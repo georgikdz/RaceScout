@@ -1,4 +1,4 @@
-# RaceScout Marathon Agent 2026 🏃
+# RaceScout Marathon Agent 🏃
 
 An AI agent that automatically finds marathons happening worldwide in 2026 and saves them to a spreadsheet — organized by month, with dates, fees, deadlines, and official URLs.
 
