@@ -41,7 +41,7 @@ Regions: `Europe`, `North America`, `South America`, `Asia`, `Africa`, `Oceania`
 
 - Python 3.10+
 - A [Gemini API key](https://aistudio.google.com) (free)
-- A [SerpAPI key](https://serpapi.com) (100 free searches/month)
+- A [SerpAPI key](https://serpapi.com) (250 free searches/month)
 
 ---
 
